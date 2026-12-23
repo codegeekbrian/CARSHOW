@@ -24,6 +24,7 @@ if (!isset($settings)) {
     <link rel="stylesheet" href="<?php echo url('assets/css/reset.css'); ?>">
     <link rel="stylesheet" href="<?php echo url('assets/css/layout.css'); ?>">
     <link rel="stylesheet" href="<?php echo url('assets/css/components.css'); ?>">
+    <link rel="stylesheet" href="<?php echo url('assets/css/tw-out.css'); ?>">
 </head>
 <body class="page-<?php echo $current_page ?? 'default'; ?>">
 

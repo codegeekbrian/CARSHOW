@@ -16,17 +16,6 @@ Thumbs.db
 .env
 *.sql
 
-# Local database files
-data/*.db
-data/*.sqlite
-data/*.sqlite3
-data/*.db-journal
-data/*.sqlite-journal
-data/*.db-wal
-data/*.db-shm
-data/*.sqlite-wal
-data/*.sqlite-shm
-
 # Cache files
 cache/*
 !cache/.gitkeep
@@ -55,3 +44,7 @@ data/public_data_backup_*.json
 
 # Composer / vendor
 vendor/
+
+node_modules/
+diagrams/
+data/
